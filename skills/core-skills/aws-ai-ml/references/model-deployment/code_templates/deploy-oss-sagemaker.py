@@ -25,7 +25,7 @@ ADAPTER_IC_NAME = f"{ENDPOINT_NAME}-adapter"
 # NOTE FOR AGENT: Only include the ACCEPT_EULA line below for Meta/Llama models.
 # For all other models (Apache 2.0, MIT, Qwen License, etc.) remove the ACCEPT_EULA
 # variable and the model_builder.accept_eula line entirely — they do not apply.
-ACCEPT_EULA = [ACCEPT_EULA]  # Meta/Llama only — remove this line for non-Meta models
+ACCEPT_EULA = True  # Meta/Llama only — remove this line for non-Meta models
 
 # Cell 3: Build Model
 
