@@ -35,7 +35,7 @@ CUSTOM_METRICS = None
 # Uncomment this code to load the custom metrics from that file:
 # CUSTOM_METRICS = json.loads((Path("[PROJECT_DIR]") / "custom_metrics.json").read_text())
 S3_OUTPUT = "[S3_OUTPUT_PATH]"
-EVALUATE_BASE = [TRUE_OR_FALSE]
+EVALUATE_BASE = False  # set to True to also evaluate the base model for comparison
 
 # MLflow configuration
 MLFLOW_EXPERIMENT_NAME = "[MLFLOW_EXPERIMENT_NAME]"
