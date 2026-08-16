@@ -327,7 +327,7 @@ class PricingLoader:
             for row in csv.DictReader(f):
                 family = row.get("Product Family", "")
                 region = row.get("Region Code", "")
-                engine = row.get("Cache Engine", "").lower()
+                engine = _normalize_engine(row.get("Cache Engine", ""))
                 term = row.get("TermType", "")
                 try:
                     price = float(row.get("PricePerUnit", "0"))
